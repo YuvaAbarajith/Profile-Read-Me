@@ -1,4 +1,4 @@
-# 👋 Hi, Yuva Abarajith
+# 👋 Hi,I'm  Yuva Abarajith
 🎯 Data Analyst | Data Science Enthusiast | Python Developer  
 📊 Passionate about solving real-world problems using data, analytics & AI.
 
